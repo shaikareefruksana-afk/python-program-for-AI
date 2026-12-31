@@ -36,3 +36,7 @@ Tracking marks by hand makes it slow to find averages, ranks and students who ne
 | Modules and packages | analyzer/ |
 | Validation | models.py |
 | NumPy and Pandas | analytics.py |
+
+## Sample output
+![Report](screenshots/output_report.png)
+![Validation](screenshots/output_validation.png)
