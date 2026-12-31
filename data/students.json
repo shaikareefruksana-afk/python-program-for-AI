@@ -1,0 +1,5 @@
+[
+  {"roll_no": "S101", "name": "Ravi Kumar", "marks": {"python": 88, "maths": 76, "statistics": 81}},
+  {"roll_no": "S102", "name": "Sita Devi", "marks": {"python": 92, "maths": 89, "statistics": 85}},
+  {"roll_no": "S103", "name": "Arjun Rao", "marks": {"python": 45, "maths": 30, "statistics": 52}}
+]
